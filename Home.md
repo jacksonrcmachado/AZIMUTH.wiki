@@ -1,6 +1,4 @@
-# AZIMUTH
-
-O ABP é um aplicativo móvel desenvolvido como projeto do 4º semestre da faculdade. Ele foi projetado para transmitir, receber, armazenar e visualizar dados de localização de derivadores de maneira eficiente e intuitiva, oferecendo praticidade e facilidade de uso diretamente no celular.
+O AZIMUTH é um aplicativo móvel desenvolvido como projeto do 4º semestre da faculdade. Ele foi projetado para transmitir, receber, armazenar e visualizar dados de localização de derivadores de maneira eficiente e intuitiva, oferecendo praticidade e facilidade de uso diretamente no celular.
 
 <!--
 
