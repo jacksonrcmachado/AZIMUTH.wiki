@@ -25,13 +25,13 @@ Nesta aplicação, utilizamos uma placa Arduino para capturar a posição em coo
 
 > [Veja a documentação completa sobre a placa aqui.](https://github.com/jacksonrcmachado/AZIMUTH/wiki/Informa%C3%A7%C3%B5es-da-Placa)
 
-<!--
-
 ### Modelagem dos Dados
 
 A modelagem de banco de dados é o processo de organizar e estruturar os dados de forma a atender às necessidades de um sistema, assegurando eficiência, consistência e integridade. Neste contexto, você encontrará informações detalhadas sobre as tabelas e os relacionamentos entre elas.
 
 > [Veja a documentação completa do banco de dados aqui.]()
+
+<!--
 
 ### Documentação das rotas
 
